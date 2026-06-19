@@ -3787,6 +3787,18 @@ __metadata:
   languageName: node
   linkType: hard
 
+"twenty-client-sdk@npm:2.1.0":
+  version: 2.1.0
+  resolution: "twenty-client-sdk@npm:2.1.0"
+  dependencies:
+    "@genql/cli": "npm:^3.0.3"
+    "@genql/runtime": "npm:^2.10.0"
+    esbuild: "npm:^0.25.0"
+    graphql: "npm:^16.8.1"
+  checksum: 10c0/cd4248fbb756f5ab8ed8fddf8db37e8776b870fa7d218f7d2cd8ff7f0c2a1764b2156e70c8395b0b7095384991d803570e7725efa32102014cfb1b32dc9f0577
+  languageName: node
+  linkType: hard
+
 "twenty-exa@workspace:.":
   version: 0.0.0-use.local
   resolution: "twenty-exa@workspace:."
@@ -3795,15 +3807,15 @@ __metadata:
     exa-js: "npm:^2.12.1"
     oxlint: "npm:^0.16.0"
     twenty-client-sdk: "npm:2.0.0"
-    twenty-sdk: "npm:2.0.0"
+    twenty-sdk: "npm:2.1.0"
     typescript: "npm:^5.9.3"
     vitest: "npm:^3.1.1"
   languageName: unknown
   linkType: soft
 
-"twenty-sdk@npm:2.0.0":
-  version: 2.0.0
-  resolution: "twenty-sdk@npm:2.0.0"
+"twenty-sdk@npm:2.1.0":
+  version: 2.1.0
+  resolution: "twenty-sdk@npm:2.1.0"
   dependencies:
     "@genql/cli": "npm:^3.0.3"
     "@genql/runtime": "npm:^2.10.0"
@@ -3823,7 +3835,7 @@ __metadata:
     react: "npm:^19.0.0"
     react-dom: "npm:^19.0.0"
     tinyglobby: "npm:^0.2.15"
-    twenty-client-sdk: "npm:2.0.0"
+    twenty-client-sdk: "npm:2.1.0"
     typescript: "npm:^5.9.2"
     uuid: "npm:^13.0.0"
     vite: "npm:^7.0.0"
@@ -3831,7 +3843,7 @@ __metadata:
     zod: "npm:^4.1.11"
   bin:
     twenty: dist/cli.cjs
-  checksum: 10c0/ea0d50a002e88b177555987840fa9dfeda0f3482f42240bda04a79485f69e9717492a265de8080f599e03960859cbcab0e686c6b6bf8fe0872139f9dc1645dd5
+  checksum: 10c0/6584e50b1b8c861ef3c7593f9fea47adbc5a77ef1221076e861dca425cf334335d67111645775ca318c9fc9a6ad513032e619f9cba6f01bf5ddfb22f897248b7
   languageName: node
   linkType: hard
 
@@ -3986,8 +3998,8 @@ __metadata:
   linkType: hard
 
 "vite@npm:^5.0.0 || ^6.0.0 || ^7.0.0-0, vite@npm:^7.0.0":
-  version: 7.3.2
-  resolution: "vite@npm:7.3.2"
+  version: 7.3.5
+  resolution: "vite@npm:7.3.5"
   dependencies:
     esbuild: "npm:^0.27.0"
     fdir: "npm:^6.5.0"
@@ -4036,7 +4048,7 @@ __metadata:
       optional: true
   bin:
     vite: bin/vite.js
-  checksum: 10c0/74be36907e208916f18bfec81c8eba18b869f0a170f1ece0a4dcb14874d0f0e7c022fb6c2ad896e3ee6c973fe88f53ac23b4078879ada340d8b263260868b8d4
+  checksum: 10c0/4ad700649ed2ebd1e726d32f3f6e41eecbec4e29bcb5977805f3d43a5659280518aa431b0fc61adc1879df4fe1978d7cfc7dbbe54cdf014022385052967721e8
   languageName: node
   linkType: hard
 
