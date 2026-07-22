@@ -178,7 +178,7 @@
     "sharp": "0.32.6",
     "sns-payload-validator": "^2.1.0",
     "stripe": "19.3.1",
-    "tar": "^7.5.9",
+    "tar": "^7.5.19",
     "temporal-polyfill": "^0.3.0",
     "transliteration": "2.3.5",
     "tsconfig-paths": "^4.2.0",
